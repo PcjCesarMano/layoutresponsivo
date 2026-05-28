@@ -1,0 +1,44 @@
+.titulo{
+    color: red;
+    font-size: 52px;
+}
+.subtitulo{
+    color: darkblue;
+}
+.texto{
+    color: gray;
+}
+/*RESPONSIVIDADE*/
+
+@media print{
+    body{
+        background-color: black;
+    }
+
+
+    .texto{
+        color: yellow;
+    }
+}
+
+@media screen and (min-width:600px) and (max-width:1024px) {
+        body{
+            background-color: yellow;
+        }
+            
+        .titulo{
+            font-size: 32px;
+        }      
+    }
+    @media screen and (max-width:800px){
+        .subtitulo{
+            display: none;
+        }
+        
+    }
+
+    @media (orientation:landscape){
+        body{
+            background-color: violet;
+        }
+    }

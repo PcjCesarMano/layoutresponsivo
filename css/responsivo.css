@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+#container{
+    width: 920px;
+    height: auto;
+    margin: 0 auto;
+}
+
+header{
+    width: 920px;
+    height: 320px;
+    background-color: red;
+    margin-bottom: 10px;
+}
+main{
+    width: 920px;
+    height: auto;
+}
+
+.conteudo1{
+    width: 300px;
+    height: 250px;
+    background-color: green;
+    float: left;
+}
+.conteudo2{
+    width: 300px;
+    height: 250px;
+    background-color: blue; 
+    float: left;
+    margin: 0 10px 0 10px;
+}
+
+.conteudo3{
+    width: 300px;
+    height: 250px;
+    background-color: yellow; 
+    float: left;
+}
+
+footer{
+    width: 920px;
+    height: 100px;
+    margin-top: 10px;
+    background-color: black;
+    clear: both;
+}
